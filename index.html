@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Nike Page </title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        
+        .top-bar {
+            display: flex;
+            justify-content: space-between;
+            padding: 8px 40px;
+            background: #f5f5f5;
+            font-size: 14px;
+        }
+
+        .top-bar a {
+            margin-left: 15px;
+            text-decoration: none;
+            color: black;
+        }
+
+        .top-bar .brand img {
+            height: 24px;
+            vertical-align: middle;
+            margin-right: 8px;
+        }
+
+      
+        .navbar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 15px 40px;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        .nav-links {
+            list-style: none;
+            display: flex;
+            gap: 25px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: black;
+            font-weight: 500;
+        }
+
+        .icons {
+            display: flex;
+            gap: 15px;
+            align-items: center;
+        }
+
+        .icons input {
+            padding: 6px 12px;
+            border-radius: 20px;
+            border: 1px solid #ccc;
+        }
+
+        
+        .hero {
+            width: 100%;
+            height: calc(100vh - 120px);
+        }
+
+        .hero img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* Footer */
+        .footer {
+            background-color: #333;
+            color: white;
+            padding: 30px;
+            text-align: center;
+            margin-top: 50px;
+        }
+
+        .footer-columns {
+            margin-bottom: 30px;
+        }
+
+        .footer-col {
+            display: inline-block;
+            width: 30%;
+            margin: 10px;
+            text-align: left;
+            vertical-align: top;
+        }
+
+        .footer-col h4 {
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .footer-col ul {
+            list-style: none;
+        }
+
+        .footer-col li {
+            margin-bottom: 5px;
+            font-size: 13px;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid #555;
+            padding-top: 15px;
+        }
+
+        .footer-bottom p {
+            margin-bottom: 10px;
+            font-size: 13px;
+        }
+
+        .footer-links a {
+            color: white;
+            text-decoration: none;
+            margin: 0 10px;
+            font-size: 12px;
+        }
+
+        .footer-links a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+
+<body>
+
+   
+    <div class="top-bar">
+        <div class="brand">
+            <img src="logo.jpeg" alt="Brand logo">
+            <strong>Jordan</strong> | <strong>Nike</strong>
+        </div>
+        <div>
+            <a href="#">Help</a>
+            <a href="#">Join Us</a>
+            <a href="#">Sign In</a>
+        </div>
+    </div>
+
+  
+    <div class="navbar">
+        <div class="logo" style="font-family:STENCIL">NIKE</div>
+
+    <center>
+
+
+        <a href="index.html" style="color:black; text-align:center;">Home </a> |
+        <a href="products.html" style="color:#121312; text-align:center;">Products</a> |
+        <a href="cart.html" style="color:#121313;text-align:center;">Cart </a>
+    </center>
+
+    <hr style="border:1px solid #060707;">
+
+
+    <center>
+
+
+        <div class="icons">
+            <input type="text" placeholder="Search">
+            <span>♡</span>
+            <span>🛒</span>
+        </div>
+    </div>
+
+   
+    <div class="hero">
+        <img src="FRONT.png" alt="Nike Athlete">
+    </div>
+
+   
+<footer class="footer">
+    <div class="footer-columns">
+
+        <div class="footer-col">
+            <h4>Resources</h4>
+            <ul>
+                <li>Find A Store</li>
+                <li>Become A Member</li>
+                <li>Running Shoe Finder</li>
+                <li>Product Advice</li>
+                <li>Nike Coaching</li>
+                <li>Send Us Feedback</li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h4>Help</h4>
+            <ul>
+                <li>Get Help</li>
+                <li>Order Status</li>
+                <li>Delivery</li>
+                <li>Returns</li>
+                <li>Payment Options</li>
+                <li>Contact Us On Nike.com Inquiries</li>
+                <li>Contact Us On All Other Inquiries</li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h4>Company</h4>
+            <ul>
+                <li>About Nike</li>
+                <li>News</li>
+                <li>Careers</li>
+                <li>Investors</li>
+                <li>Sustainability</li>
+                <li>Impact</li>
+                <li>Report a Concern</li>
+            </ul>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2025 Nike, Inc. All rights reserved</p>
+        <div class="footer-links">
+            <a href="#">Guides</a>
+            <a href="#">Terms of Sale</a>
+            <a href="#">Terms of Use</a>
+            <a href="#">Nike Privacy Policy</a>
+            <a href="#">Privacy Settings</a>
+        </div>
+    </div>
+</footer>
+
+
+</body>
+</html>

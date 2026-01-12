@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>NIKE Cart</title>
+    <style>
+        body {
+            background-color: beige;
+            font-family: Arial;
+        }
+        h1 {
+            text-align: center;
+            color: rgb(63, 21, 21);
+        }
+        table {
+            border: 1px solid black;
+            width: 70%;
+            margin: 20px auto;
+            border-collapse: collapse;
+        }
+        th, td {
+            border: 1px solid black;
+            padding: 10px;
+            text-align: left;
+        }
+        th {
+            background-color: lightgray;
+        }
+        .total {
+            font-weight: bold;
+            background-color: lightyellow;
+        }
+        button {
+            display: block;
+            margin: 20px auto;
+            padding: 10px 20px;
+            background-color: gray;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body style="
+background-image: url('bg1.png');
+background-size: cover;
+background-position: center;
+background-repeat: no-repeat;
+background-color:rgba(255,255,255,0.85);
+font-family:Verdana;
+color:black;
+">
+
+    <h1>YOUR SHOPPING CART</h1>
+    <hr>
+
+    <center>
+        <a href="index.html">Home</a> |
+        <a href="products.html">Products</a> |
+        <a href="cart.html">Cart</a>
+    </center>
+
+    <hr>
+
+    <table style="background-color:rgba(255,255,255,0.85);">
+        <tr>
+            <th>Sneakers</th>
+            <th>Price</th>
+        </tr>
+        <tr>
+            <td>Nike Air Force 1</td>
+            <td>₹7,999</td>
+        </tr>
+        <tr>
+            <td>Nike Revolution 6</td>
+            <td>₹4,999</td>
+        </tr>
+        <tr class="total">
+            <td>total</td>
+            <td>₹12,998</td>
+        </tr>
+    </table>
+
+    <br>
+
+    <center>
+        <button onclick="alert('Order placed!')">Checkout</button><br><br>
+         <div class="footer-bottom">
+        <p>© 2025 Nike, Inc. All rights reserved</p>
+        <div class="footer-links">
+            <a href="#">Guides</a>
+            <a href="#">Terms of Sale</a>
+            <a href="#">Terms of Use</a><br><br>
+            <a href="#">Nike Privacy Policy</a>
+            <a href="#">Privacy Settings</a>
+        </div>
+    </div>
+    </center>
+
+</body>
+</html>
